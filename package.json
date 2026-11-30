@@ -1,22 +1,18 @@
 {
   "name": "proyecto-backend-ups",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Backend API para HardwareLab UPS con Express, MySQL y Socket.IO",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "compression": "^1.8.2",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.9",
-    "express": "^5.3.0",
-    "express-session": "^1.19.0",
-    "mysql2": "^3.24.6",
-    "socket.io": "^4.8.4"
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.9.7",
+    "socket.io": "^4.7.5"
   }
 }
